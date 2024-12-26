@@ -9,3 +9,4 @@ https://www.reddit.com/r/aws/comments/11bpfen/when_would_you_not_choose_dynamodb
 # Auth
 https://www.reddit.com/r/nextjs/comments/1f31n7z/should_i_use_nextauth_or_implement_jwt_and/
 https://lucia-auth.com/sessions/basic-api/prisma
+https://stackoverflow.com/questions/43452896/authentication-jwt-usage-vs-session
